@@ -1,0 +1,15 @@
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+#vector DB
+chromadb
+tiktoken
+# OpenAI Integration
+langchain-openai
+openai
+
+
+# Environment Variable Management
+python-dotenv 
+pypdf
